@@ -1,4 +1,4 @@
-MySQL SQL Practice
+MySQL SQL Practice 
 
 About This Repository
 
