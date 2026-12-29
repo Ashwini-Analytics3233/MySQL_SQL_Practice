@@ -37,3 +37,32 @@ Currently learning and practising SQL through hands-on exercises.
 ---
 
 Learning step by step and improving my SQL skills.
+
+
+
+
+## Day 5 – SQL Fundamentals Checkpoint
+
+### Employee Database Management
+
+**Database:** company_db
+
+**Tool:** MySQL Workbench
+
+### Concepts Practiced
+- CREATE DATABASE and CREATE TABLE
+- PRIMARY KEY and NOT NULL
+- ALTER TABLE (ADD, MODIFY, DROP)
+- INSERT INTO
+- UPDATE and DELETE
+- SELECT and WHERE
+- DISTINCT
+- ORDER BY (ASC and DESC)
+- LIMIT and OFFSET
+- Column Aliases
+
+### Assignment File
+[View SQL Assignment](Assignment_SQL_Codegnan.sql)
+
+### Learning Outcome
+Practiced creating and managing an employee database and writing SQL queries to retrieve, filter, sort and modify employee records.
