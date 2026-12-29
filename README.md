@@ -41,6 +41,7 @@ Learning step by step and improving my SQL skills.
 
 
 
+
 ## Day 5 – SQL Fundamentals Checkpoint
 
 ### Employee Database Management
