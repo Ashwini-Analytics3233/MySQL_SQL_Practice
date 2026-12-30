@@ -39,7 +39,7 @@ Currently learning and practising SQL through hands-on exercises.
 Learning step by step and improving my SQL skills.
 
 
-## Day 5 – SQL Fundamentals Checkpoint
+## SQL Fundamentals Checkpoint
 
 ### Employee Database Management
 
