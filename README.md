@@ -39,21 +39,6 @@ Currently learning and practising SQL through hands-on exercises.
 Learning step by step and improving my SQL skills.
 
 
-
-## SQL – Operators
-
-Today I learned and practised SQL Operators.
-
-### Topics Covered
-1. Arithmetic Operators
-2. Comparison Operators
-3. Logical Operators
-
-### Learning Outcome
-Practised SQL queries using arithmetic, comparison, and logical operators to improve my understanding of SQL.
-
-
-
 ## Day 5 – SQL Fundamentals Checkpoint
 
 ### Employee Database Management
@@ -79,3 +64,16 @@ Practised SQL queries using arithmetic, comparison, and logical operators to imp
 
 ### Learning Outcome
 Practiced creating and managing an employee database and writing SQL queries to retrieve, filter, sort and modify employee records.
+
+
+## SQL – Operators
+
+Today I learned and practised SQL Operators.
+
+### Topics Covered
+1. Arithmetic Operators
+2. Comparison Operators
+3. Logical Operators
+
+### Learning Outcome
+Practised SQL queries using arithmetic, comparison, and logical operators to improve my understanding of SQL.
