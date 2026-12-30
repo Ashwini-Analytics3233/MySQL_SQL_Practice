@@ -2,7 +2,7 @@ MySQL SQL Practice
 
 About This Repository
 
-This repository contains my hands-on SQL practice using MySQL. I am learning SQL concepts and improving my database querying skills through practical exercises.
+This repository contains my hands-on SQL practice using MySQL. I am learning SQL concepts and improving my database querying skills  through practical exercises.
 
 Topics Covered
 
