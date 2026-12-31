@@ -49,7 +49,7 @@ Learning step by step and improving my SQL skills.
 
 ### Concepts Practiced
 - CREATE DATABASE and CREATE TABLE
-- PRIMARY KEY and NOT NULL
+- PRIMARY KEY and NOT NULL 
 - ALTER TABLE (ADD, MODIFY, DROP)
 - INSERT INTO
 - UPDATE and DELETE
@@ -77,3 +77,28 @@ Today I learned and practised SQL Operators.
 
 ### Learning Outcome
 Practised SQL queries using arithmetic, comparison, and logical operators to improve my understanding of SQL.
+
+
+# SQL – Bitwise and Special Operators
+
+## Topics Learned
+
+Today, I learned the following SQL concepts:
+
+### 1. Bitwise Operators
+- Bitwise AND (&)
+- Bitwise OR (|)
+- Bitwise XOR (^)
+- Bitwise NOT (~)
+
+### 2. Special Operators
+- IN
+- BETWEEN
+- IS NULL
+- LIKE
+- EXISTS
+
+## Learning Goal
+Understanding how different SQL operators work and practising them with queries.
+
+**Learning SQL step by step!**
